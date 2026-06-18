@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+static/uploads/*
+!static/uploads/.gitkeep
+.DS_Store
+*.log
+data/
+static/exports/
+.idea/
+.venv/
